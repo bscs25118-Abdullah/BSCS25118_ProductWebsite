@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="BSCS25118_styles.css" />
+    <title>Products</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="BSCS25118_Home.html">
+            <button onclick="greet()">HOME</button>
+            </a>
+            <a href ="BSCS25118_Products.html">PRODUCTS</a>
+            <a href = "BSCS25118_Contact.html">ABOUT US </a>
+        </nav>
+    </header>
+
+    <main>
+    <div class = "product-box product-box1">
+        <img src = "/BSCS25118_image03.webp" alt = "Hand-Held console" class="product-image">
+        <div class = "product-details">
+            <h2 class = "product-name">Game Rock E5 console</h2>
+            <p class = "product-price"> $230</p>
+            <p id="stock1" class = "product-availability"> In Stock </p>
+            <button onclick = "availability('stock1')">Availability</button>
+            <p>Enjoy powerful, portable gaming with the new Game Rock E5 handheld console, delivering stunning visuals and seamless controls wherever you go. Dive into a vast game library and experience true gaming freedom in the palm of your hand.</p>
+        </div>
+    </div>
+    
+    <div class = "product-box product-box2">
+        <img src = "/BSCS25118_image04.jpg" alt = "Gaming Mouse" class = "product-image">
+        <div class = "product-details">
+            <h2 class = "product-name">Pulsar XV3 Gaming Mouse</h2>
+            <p class = "product-price">$120</p>
+            <p id = "stock2" class = "product-availability"> In Stock</p>
+            <button onclick = "availability('stock2')">Availability</button>
+            <p>The Pulsar XV3 gaming mouse offers ultra-lightweight comfort at just 55g with a flagship XS-1 sensor delivering up to 32,000 DPI for precision gaming. It features a hybrid ergonomic design, durable Kailh optical switches rated for 80 million clicks, and fully customizable settings for peak performance.</p>
+        </div>
+    </div>
+
+    <div class = "product-box product-box3">
+        <img src = "/BSCS25118_image05.jpg" alt = "Wireless Headphones" class = "product-image">
+        <div class = "product-details">
+            <h2 class = "product-name">AudioFine H23 Wireless Headphones</h2>
+            <p class = "product-price">$110</p>
+            <p id = "stock3" class = "product-availability"> In Stock </p>
+            <button onclick = "availability('stock3')">Availability</button>
+            <p>Experience crystal-clear sound and long-lasting comfort with the AudioFine H23 wireless headphone, featuring advanced noise cancellation and up to 30 hours of battery life. Perfect for immersive gaming or music on the go with seamless Bluetooth connectivity.</p>
+        </div> 
+    </div>
+
+    <div class = "product-box product-box4">
+        <img src = "/BSCS25118_image06.jpg" alt = "4K Monitor" class ="product-image">
+        <div class = "product-details">
+            <h2 class = "product-name">Predator FX34 4K Monitor</h2>
+            <p class = "product-price">$320</p>
+            <p id = "stock4" class = "product-availability"> In Stock </p>
+            <button onclick = "availability('stock4')">Availability</button>
+            <p>The Predator FX34 offers a 24-inch screen with vivid colors, HDR support, and ultra-thin bezels for a sleek, immersive viewing experience</p>
+        </div>
+    </div>
+
+    <div class = "product-box product-box5">
+        <img src = "/BSCS25118_image07.jpg" alt = "Gaming Laptop" class = "product-image">
+        <div class = "product-details">
+            <h2 class = "product-name">Apex Nova Pro Gaming Laptop</h2>
+            <p class = "product-price">$1050</p>
+            <p id = "stock5" class = "product-availability">In Stock</p>
+            <button onclick = "availability('stock5')">Availability</button>
+            <p>This gaming laptop is powered by a high-performance Intel Core i9 processor, paired with an NVIDIA GeForce RTX 4080 GPU for stunning graphics and smooth gameplay. Equipped with 16GB RAM and a 1TB SSD, it ensures an immersive gaming experience with its top of the line performance.</p>
+        </div>
+    </div>
+
+    <div class = "product-box product-box6">
+        <img src = "/BSCS25118_image08.webp" alt = "Smart Home Speaker" class = "product-image">
+        <div class = "product-details">
+            <h2 class = "product-name">AuraVoice V2</h2>
+            <p class = "product-price">$180</p>
+            <p id = "stock6" class = "product-availability">In Stock</p>
+            <button onclick = "availability('stock6')">Availability</button>
+            <p>The AuraVoice V2 is a voice-controlled smart home speaker with rich sound quality, smart home integration, and sleek compact design.</p>
+
+        </div>
+    </div>
+    </main>
+
+<script src="BSCS25118_script.js"></script>
+</body>
+</html>

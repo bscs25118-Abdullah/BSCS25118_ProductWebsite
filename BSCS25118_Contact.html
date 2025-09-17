@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="BSCS25118_styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="BSCS25118_Home.html">
+            <button onclick="greet()">HOME</button>
+            </a>
+            <a href="BSCS25118_Products.html">PRODUCTS</a>
+            <a href="BSCS25118_Contact.html">ABOUT US</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-box">
+            <h1>Contact Us</h1>
+            <p><b>Cell Number:</b> 0337 5558923</p>
+            <p><b>Email:</b> CrystalTech@gmail.com</p>
+            <p><b>Location:<b> Arfa Tower, Level 6, LT02, Lahore, Pakistan</p>
+
+            <div class="social-media">
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/abdullah-zulfiqar-566697383/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        
+
+            <h2>Submit Form</h2>
+            <form onsubmit="return validateForm()">
+                <label>Name:</label><br>
+                <input type="text" id="name"><br><br>
+                <label>Email:</label><br>
+                <input type="text" id="email"><br><br>
+                <label>Message:</label><br>
+                <textarea id="message"></textarea><br><br>
+                <button type="submit">Submit</button><br>
+            </form>
+        </section>
+    </main>
+<script src="BSCS25118_script.js"></script>
+
+
+</body>
+</html>
